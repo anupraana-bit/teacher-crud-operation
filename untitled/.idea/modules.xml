@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AssignmentDesign.iml" filepath="$PROJECT_DIR$/AssignmentDesign.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CSW/CSW.iml" filepath="$PROJECT_DIR$/CSW/CSW.iml" />
+      <module fileurl="file://$PROJECT_DIR$/post/post.iml" filepath="$PROJECT_DIR$/post/post.iml" />
+    </modules>
+  </component>
+</project>

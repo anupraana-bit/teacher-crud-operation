@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="pcps-design-pattern-main:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/pcps_design_pattern_main_jar</output-path>
+    <root id="archive" name="pcps-design-pattern-main.jar">
+      <element id="module-output" name="pcps-design-pattern-main" />
+    </root>
+  </artifact>
+</component>
